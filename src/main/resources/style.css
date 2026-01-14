@@ -1,0 +1,615 @@
+/* Modern Dark Theme - Cyberpunk/Space Aesthetic (Default) */
+.root {
+    -fx-background-color: radial-gradient(center 50% 50%,
+            radius 100%,
+            #1a1a2e,
+            #16213e);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* Titles */
+.title-text {
+    -fx-fill: white;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(gaussian, #000000, 20, 0, 0, 0);
+}
+
+.subtitle-text {
+    -fx-fill: white;
+    -fx-font-weight: 200;
+    -fx-effect: dropshadow(gaussian, #ffffff2f, 2, 0, 0, 2);
+}
+
+/* Menu Card / Button Styling (Glassmorphism) */
+.menu-card {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    /* Very transparent white */
+    -fx-background-radius: 15;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-radius: 15;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+    -fx-margin-top: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 10, 0, 0, 5);
+}
+
+.menu-card:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.142);
+    /* Neon Cyan border on hover */
+    -fx-effect: dropshadow(gaussian, #ffffff, 15, 0.3, 0, 0);
+}
+
+.menu-card-title {
+    -fx-fill: white;
+    -fx-font-weight: bold;
+}
+
+.menu-card-desc {
+    -fx-fill: #cfcfcf;
+}
+
+/* Background Shapes */
+.floating-shape {
+    -fx-fill: rgba(255, 255, 255, 0.03);
+    -fx-stroke: rgba(255, 255, 255, 0.05);
+    -fx-stroke-width: 2;
+}
+
+.floating-letter {
+    -fx-fill: white;
+    -fx-font-weight: 900;
+    -fx-font-size: 150px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.852), 20, 0, 0, 0);
+    -fx-opacity: 0.15;
+}
+
+/* Top HUD Bar */
+.top-bar {
+    -fx-padding: 20;
+    -fx-background-color: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.8),
+            transparent);
+}
+
+.hud-item {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 20;
+    -fx-padding: 5 15 5 15;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 5, 0, 0, 2);
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-radius: 20;
+}
+
+.hud-text {
+    -fx-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.hud-value {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.icon-button {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 50%;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-max-width: 40;
+    -fx-max-height: 40;
+    -fx-alignment: center;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-radius: 50%;
+}
+
+.icon-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-effect: dropshadow(gaussian, white, 5, 0, 0, 0);
+}
+
+.iconAvatar {
+    -fx-fill: white;
+    -fx-font-size: 20px;
+}
+
+/* Base Layouts */
+.content-container {
+    -fx-spacing: 40;
+}
+
+.menu-container {
+    -fx-spacing: 30;
+}
+
+/* =========================================
+   LIGHT THEME OVERRIDES 
+   ========================================= */
+.root.light-theme {
+    -fx-background-color: radial-gradient(center 50% 50%,
+            radius 100%,
+            #f0f2f5,
+            #ffffff);
+}
+
+.light-theme .title-text {
+    -fx-fill: #16213e;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 0);
+}
+
+.light-theme .subtitle-text {
+    -fx-fill: #2c3e50;
+    -fx-effect: none;
+}
+
+.accent-text-theme {
+    -fx-fill: white;
+}
+
+.light-theme .accent-text-theme {
+    -fx-fill: #16213e;
+}
+
+.light-theme .menu-card {
+    -fx-background-color: rgba(255, 255, 255, 0.7);
+    -fx-border-color: rgba(0, 0, 0, 0.1);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 5);
+}
+
+.light-theme .btn-success:hover {
+    -fx-background-color: #27ae60;
+}
+
+.btn-warning {
+    -fx-background-color: #f1c40f;
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+    -fx-border-color: #f39c12;
+}
+
+.btn-warning:hover {
+    -fx-background-color: #f39c12;
+}
+
+.light-theme .menu-card:hover {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #3498db;
+    -fx-effect: dropshadow(gaussian, #3498db, 15, 0.3, 0, 0);
+}
+
+.light-theme .menu-card-title {
+    -fx-fill: #2c3e50;
+}
+
+.light-theme .menu-card-desc {
+    -fx-fill: #7f8c8d;
+}
+
+.light-theme .floating-shape {
+    -fx-fill: rgba(0, 50, 150, 0.05);
+    /* Slight blue for light theme */
+    -fx-stroke: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .floating-letter {
+    -fx-fill: #2c3e50;
+    -fx-effect: none;
+}
+
+.light-theme .top-bar {
+    -fx-background-color: linear-gradient(to bottom,
+            rgba(255, 255, 255, 0.9),
+            transparent);
+}
+
+.light-theme .hud-item {
+    -fx-background-color: rgba(0, 0, 0, 0.05);
+    -fx-border-color: rgba(0, 0, 0, 0.1);
+    -fx-effect: none;
+}
+
+.light-theme .hud-text {
+    -fx-fill: #2c3e50;
+}
+
+.light-theme .hud-value {
+    -fx-fill: #e67e22;
+    /* Burnt Orange for contrast */
+}
+
+.light-theme .icon-button {
+    -fx-background-color: rgba(0, 0, 0, 0.05);
+    -fx-border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .icon-button:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.1);
+    -fx-effect: none;
+}
+
+.light-theme .iconAvatar {
+    -fx-fill: #2c3e50;
+}
+
+/* =========================================
+   TABLE VIEW & FORM STYLES
+   ========================================= */
+/* =========================================
+   MODERN & SIMPLE TABLE STYLES
+   ========================================= */
+.custom-table {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    /* Dark semi-transparent background */
+    -fx-base: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-width: 1;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+.custom-table .column-header-background {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    /* Very subtle header bg */
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+}
+
+.custom-table .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 50px;
+    /* Taller header */
+    -fx-border-width: 0 1 0 0;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+}
+
+.custom-table .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 16px;
+    /* Larger Text */
+    -fx-alignment: CENTER_LEFT;
+}
+
+.custom-table .table-cell {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    /* Larger Text */
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 15 0 15 20;
+    /* More spacing */
+    -fx-border-color: transparent rgba(255, 255, 255, 0.05) transparent transparent;
+}
+
+.custom-table .table-row-cell {
+    -fx-background-color: transparent;
+    /* Clean look */
+    -fx-border-width: 0 0 1 0;
+    /* Separator line only */
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+}
+
+.custom-table .table-row-cell:odd {
+    -fx-background-color: rgba(255, 255, 255, 0.02);
+    /* Very subtle stripe */
+}
+
+.custom-table .table-row-cell:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    /* Highlight on hover */
+    -fx-cursor: hand;
+}
+
+.custom-table .table-row-cell:selected {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    /* Simple selection */
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+}
+
+/* Scrollbar customization for the table */
+.custom-table .virtual-flow .scroll-bar:vertical,
+.custom-table .virtual-flow .scroll-bar:vertical .track,
+.custom-table .virtual-flow .scroll-bar:vertical .track-background,
+.custom-table .virtual-flow .scroll-bar:horizontal,
+.custom-table .virtual-flow .scroll-bar:horizontal .track,
+.custom-table .virtual-flow .scroll-bar:horizontal .track-background {
+    -fx-background-color: transparent;
+}
+
+.custom-table .virtual-flow .scroll-bar .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-background-radius: 5em;
+}
+
+/* Light Theme overrides for table */
+.light-theme .custom-table {
+    -fx-background-color: rgba(44, 62, 80, 0.15);
+    /* Semi-transparent dark blue/grey */
+    -fx-border-color: rgba(44, 62, 80, 0.3);
+}
+
+.light-theme .custom-table .column-header-background {
+    -fx-background-color: rgba(44, 62, 80, 0.1);
+    -fx-border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .custom-table .column-header .label {
+    -fx-text-fill: #2c3e50;
+}
+
+.light-theme .custom-table .table-cell {
+    -fx-text-fill: #2c3e50;
+}
+
+.light-theme .custom-table .table-row-cell {
+    -fx-border-color: rgba(0, 0, 0, 0.05);
+}
+
+.light-theme .custom-table .table-row-cell:odd {
+    -fx-background-color: rgba(0, 0, 0, 0.02);
+}
+
+.light-theme .custom-table .table-row-cell:selected {
+    -fx-background-color: rgba(0, 0, 0, 0.1);
+}
+
+.custom-table .virtual-flow .scroll-bar .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-background-radius: 5em;
+}
+
+/* Light Theme overrides for table */
+.light-theme .custom-table .virtual-flow .scroll-bar .thumb {
+    -fx-background-color: #bdc3c7;
+    /* Gray for light theme */
+}
+
+/* Buttons */
+.menu-button {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-radius: 20;
+}
+
+.menu-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.3), 10, 0, 0, 0);
+}
+
+.btn-neon {
+    -fx-background-color: rgba(0, 255, 242, 0.1);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+    -fx-border-color: #00fff2;
+    -fx-border-radius: 20;
+    -fx-effect: dropshadow(gaussian, #00fff2, 12, 0.3, 0, 0);
+}
+
+.btn-neon:hover {
+    -fx-effect: dropshadow(gaussian, #00fff2, 20, 0.5, 0, 0);
+    -fx-background-color: rgba(0, 255, 242, 0.2);
+}
+
+.btn-success {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-border-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.518), 10, 0, 0, 0);
+}
+
+.btn-warning {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-border-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.518), 10, 0, 0, 0);
+}
+
+.btn-danger {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-border-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.518), 10, 0, 0, 0);
+}
+
+.btn-primary {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-border-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.518), 10, 0, 0, 0);
+}
+
+.light-theme .menu-button {
+    -fx-text-fill: white;
+    -fx-border-color: #2c3e50;
+    -fx-background-color: #2c3e50;
+}
+
+.light-theme .menu-button:hover {
+    -fx-background-color: #2c3e50;
+    -fx-effect: none;
+    -fx-border-color: #2c3e50;
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+}
+
+/* Selection Items */
+.selection-item {
+    -fx-font-size: 18px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.selection-item .text {
+    -fx-fill: white;
+}
+
+.category-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.category-scroll .viewport {
+    -fx-background-color: transparent;
+}
+
+.content-container {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    /* Glass effect */
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-radius: 5;
+    -fx-border-width: 2;
+    -fx-padding: 30;
+}
+
+.light-theme .selection-item {
+    -fx-text-fill: black;
+}
+
+.light-theme .category-scroll {
+    -fx-background-color: rgba(44, 62, 80, 0.1);
+    -fx-border-color: rgba(44, 62, 80, 0.2);
+}
+
+.light-theme .content-container {
+    -fx-background-color: rgba(44, 62, 80, 0.05);
+    -fx-border-color: rgba(44, 62, 80, 0.2);
+}
+
+/* Difficulty Buttons */
+.difficulty-btn {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-radius: 10;
+    -fx-cursor: hand;
+}
+
+.difficulty-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+}
+
+.difficulty-btn:selected {
+    -fx-background-color: #1a5276;
+    /* Bleu plus foncé */
+    -fx-border-color: #2980b9;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 0);
+}
+
+.light-theme .difficulty-btn {
+    -fx-background-color: rgba(0, 0, 0, 0.05);
+    -fx-text-fill: #2c3e50;
+    -fx-border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .difficulty-btn:selected {
+    -fx-background-color: #00436f;
+    -fx-text-fill: white;
+}
+
+/* Game Input Styles */
+.game-input {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.3);
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+}
+
+.game-input:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-border-color: #004b7d;
+}
+
+.light-theme .game-input {
+    -fx-background-color: white;
+    -fx-text-fill: #2c3e50;
+    -fx-prompt-text-fill: #bdc3c7;
+    -fx-border-color: #bdc3c7;
+}
+
+.light-theme .game-input:focused {
+    -fx-border-color: #004b7d;
+}
+
+.game-input-valid {
+    -fx-border-color: #27ae60 !important;
+    -fx-background-color: rgba(39, 174, 96, 0.1) !important;
+    -fx-effect: dropshadow(gaussian, #27ae60, 5, 0, 0, 0);
+}
+
+.game-input-invalid {
+    -fx-border-color: #e74c3c !important;
+    -fx-background-color: rgba(231, 76, 60, 0.1) !important;
+    -fx-effect: dropshadow(gaussian, #e74c3c, 5, 0, 0, 0);
+}
+
+.game-input-loading {
+    -fx-border-color: #f1c40f !important;
+    -fx-background-color: rgba(241, 196, 15, 0.1) !important;
+    -fx-effect: dropshadow(gaussian, #f1c40f, 5, 0, 0, 0);
+}
+
+/* ScrollPane Transparency for both themes */
+.category-scroll,
+.category-scroll>.viewport,
+.light-theme .category-scroll,
+.light-theme .category-scroll>.viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+/* Light Theme CheckBox Styles */
+.light-theme .check-box {
+    -fx-text-fill: #2c3e50 !important;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.light-theme .check-box .box {
+    -fx-background-color: white;
+    -fx-border-color: #2c3e50;
+    -fx-border-width: 2px;
+    -fx-border-radius: 3px;
+}
+
+.light-theme .check-box:selected .mark {
+    -fx-background-color: white;
+    -fx-shape: "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z";
+}
+
+.light-theme .check-box:selected .box {
+    -fx-background-color: #2c3e50;
+}
+
+.light-theme .selection-item {
+    -fx-text-fill: #2c3e50 !important;
+}
+
+.light-theme .selection-item .text {
+    -fx-fill: #2c3e50 !important;
+}
+
+.game-category-label {
+    -fx-text-fill: white;
+}
+
+.light-theme .game-category-label {
+    -fx-text-fill: #2c3e50;
+}
